@@ -1,0 +1,7 @@
+Task,Client,Metric,Local-only,FedAvg,Gain
+binary,CIC-collection,F1,0.9682 +- 0.0001,0.9654 +- 0.0002,-0.0027 (95% CI +-0.0003)
+binary,NF-UQ-NIDS-v2,F1,0.9876 +- 0.0001,0.9870 +- 0.0004,-0.0006 (95% CI +-0.0004)
+binary,N-BaIoT,F1,1.0000 +- 0.0000,0.9999 +- 0.0000,-0.0000 (95% CI +-0.0000)
+multi,CIC-collection,Macro-F1,0.8358 +- 0.0018,0.7974 +- 0.0172,-0.0385 (95% CI +-0.0226)
+multi,NF-UQ-NIDS-v2,Macro-F1,0.6896 +- 0.0076,0.6849 +- 0.0130,-0.0046 (95% CI +-0.0185)
+multi,N-BaIoT,Macro-F1,0.9998 +- 0.0000,0.9997 +- 0.0001,-0.0001 (95% CI +-0.0002)

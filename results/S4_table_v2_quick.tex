@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{FedAvg vs. FedProx (F1 for binary, macro-F1 for multi-class, test set).}
+\label{tab:s4}
+\begin{tabular}{lcccc}
+\hline
+Client (task) & Local-only & FedAvg & FedProx mu=0.1 & FedProx mu=1 \\
+\hline
+CIC-collection (binary) & 0.8999 $\pm$ 0.0000 & 0.7000 $\pm$ 0.0000 & 0.6897 $\pm$ 0.0000 & 0.7544 $\pm$ 0.0000 \\
+NF-UQ-NIDS-v2 (binary) & 0.9545 $\pm$ 0.0000 & 0.9298 $\pm$ 0.0000 & 0.9231 $\pm$ 0.0000 & 0.9079 $\pm$ 0.0000 \\
+N-BaIoT (binary) & 0.9993 $\pm$ 0.0000 & 0.9990 $\pm$ 0.0000 & 0.9991 $\pm$ 0.0000 & 0.9990 $\pm$ 0.0000 \\
+CIC-collection (multi) & 0.5326 $\pm$ 0.0000 & 0.2036 $\pm$ 0.0000 & 0.2271 $\pm$ 0.0000 & 0.2529 $\pm$ 0.0000 \\
+NF-UQ-NIDS-v2 (multi) & 0.2624 $\pm$ 0.0000 & 0.1910 $\pm$ 0.0000 & 0.1918 $\pm$ 0.0000 & 0.1763 $\pm$ 0.0000 \\
+N-BaIoT (multi) & 0.9918 $\pm$ 0.0000 & 0.8788 $\pm$ 0.0000 & 0.9085 $\pm$ 0.0000 & 0.9408 $\pm$ 0.0000 \\
+\hline
+\end{tabular}
+\end{table}

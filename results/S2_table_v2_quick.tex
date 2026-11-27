@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Local-only vs. federated DNN (F1 for binary, macro-F1 for multi-class).}
+\label{tab:s2}
+\begin{tabular}{lcc}
+\hline
+Client (task) & Local-only & FedAvg \\
+\hline
+CIC-collection (binary) & 0.8999 $\pm$ 0.0000 & 0.7000 $\pm$ 0.0000 \\
+NF-UQ-NIDS-v2 (binary) & 0.9545 $\pm$ 0.0000 & 0.9298 $\pm$ 0.0000 \\
+N-BaIoT (binary) & 0.9993 $\pm$ 0.0000 & 0.9990 $\pm$ 0.0000 \\
+CIC-collection (multi) & 0.5326 $\pm$ 0.0000 & 0.2036 $\pm$ 0.0000 \\
+NF-UQ-NIDS-v2 (multi) & 0.2624 $\pm$ 0.0000 & 0.1910 $\pm$ 0.0000 \\
+N-BaIoT (multi) & 0.9918 $\pm$ 0.0000 & 0.8788 $\pm$ 0.0000 \\
+\hline
+\end{tabular}
+\end{table}
